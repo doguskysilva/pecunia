@@ -1,13 +1,16 @@
-(ns pecunia.logic.transaction)
+(ns pecunia.logic.transaction
+  (:require [schema.core :as s]
+            [pecunia.models.transaction :as models.transaction]))
 
-(defn pay-in-installments
-  [transation installment]
+(s/defn pay-in-installments :- s/Bool
+  [transation :- models.transaction/Transaction
+   installment :- s/Int]
   (/ (:amount transation) installment))
 
-(defn completed?
-  [transaction]
+(s/defn completed? :- s/Bool
+  [transaction :- models.transaction/Transaction]
   (= :completed (:status transaction)))
 
-(defn pending?
-  [transaction]
+(s/defn pending? :- s/Bool
+  [transaction :- models.transaction/Transaction]
   (= :pending (:status transaction)))

@@ -5,6 +5,7 @@
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :dependencies [[org.clojure/clojure "1.12.2"]
                  [prismatic/schema "1.4.2"]
+                 [prismatic/schema-generators "0.1.5"]
                  [cider/cider-nrepl "0.62.2"]]
   :source-paths ["src" "dev"]
   :resource-paths ["resources"]
@@ -12,4 +13,5 @@
   :target-path "target/%s"
   :profiles {:uberjar {:aot :all
                        :jvm-opts ["-Dclojure.compiler.direct-linking=true"]}}
-  :injections [(require 'user)])
+  :injections
+  [(require 'user)])
