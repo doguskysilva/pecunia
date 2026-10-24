@@ -1,11 +1,11 @@
 (ns pecunia.logic.transaction
-  (:require [schema.core :as s]
-            [pecunia.models.transaction :as models.transaction]))
+  (:require [pecunia.models.transaction :as models.transaction]
+            [schema.core :as s]))
 
 (s/defn pay-in-installments :- s/Bool
-  [transation :- models.transaction/Transaction
+  [transaction :- models.transaction/Transaction
    installment :- s/Int]
-  (/ (:amount transation) installment))
+  (/ (:amount transaction) installment))
 
 (s/defn completed? :- s/Bool
   [transaction :- models.transaction/Transaction]

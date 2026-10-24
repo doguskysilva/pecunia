@@ -6,7 +6,9 @@
   :dependencies [[org.clojure/clojure "1.12.2"]
                  [prismatic/schema "1.4.2"]
                  [prismatic/schema-generators "0.1.5"]
-                 [cider/cider-nrepl "0.62.2"]]
+                 [cider/cider-nrepl "0.62.2"]
+                 [io.pedestal/pedestal.jetty "0.7.2"]
+                 [org.slf4j/slf4j-simple "2.0.13"]]
   :source-paths ["src" "dev"]
   :resource-paths ["resources"]
   :main ^:skip-aot pecunia.core
