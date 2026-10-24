@@ -1,44 +1,9 @@
-# pecunia
+# Pecunia
 
-FIXME: description
+A Clojure service for modeling and working with financial transactions, built with Clojure, Pedestal, Schema, and Jetty.
 
-## Installation
+## About the name
 
-Download from https://example.com/FIXME.
+*Pecunia* is Latin for "money" or "wealth". The name captures the project's focus on financial transactions and the rules that describe them.
 
-## Usage
-
-FIXME: explanation
-
-    $ java -jar pecunia-0.1.0-standalone.jar [args]
-
-## Options
-
-FIXME: listing of options this app accepts.
-
-## Examples
-
-...
-
-### Bugs
-
-...
-
-### Any Other Sections
-### That You Think
-### Might be Useful
-
-## License
-
-Copyright © 2026 FIXME
-
-This program and the accompanying materials are made available under the
-terms of the Eclipse Public License 2.0 which is available at
-https://www.eclipse.org/legal/epl-2.0.
-
-This Source Code may also be made available under the following Secondary
-Licenses when the conditions for such availability set forth in the Eclipse
-Public License, v. 2.0 are satisfied: GNU General Public License as published by
-the Free Software Foundation, either version 2 of the License, or (at your
-option) any later version, with the GNU Classpath Exception which is available
-at https://www.gnu.org/software/classpath/license.html.
+The word is related to *pecus*, Latin for "cattle"—a reminder of how closely early ideas of wealth were tied to livestock and property. In this project, *pecunia* is a simple name for exploring the foundations of a financial service: typed transaction data, transaction state, and the operations built around them.
