@@ -1,0 +1,8 @@
+# Dependabot cannot read Leiningen's project.clj, so Clojure dependencies are
+# updated by hand.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

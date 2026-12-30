@@ -3,6 +3,6 @@
   (:gen-class))
 
 (defn -main
-  "I don't do a whole lot ... yet."
+  "Starts the HTTP server."
   [& _args]
   (http-server/start))
